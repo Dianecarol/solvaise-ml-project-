@@ -2,17 +2,17 @@ Solavise - Women in Data Science - ML Fundamentals
 By @Dianecarol
 
 Completed Tasks
-- Part A Classification: Will customer buy lotion?
+Part A Classification: Will customer buy lotion?
     - 1 feature: 70% accuracy
     - 2 features: 80% accuracy (beats lazy 50%)
     - Concepts: overfitting (depth 10 = train 1.00)
 
--Part B Regression: Shop sales
+Part B Regression: Shop sales
     - MAE improved: 11.18k -> 8.41k -> 4.34k FCFA
     - Coefs: temp 2.67, advert 1.88, weekend +15.56k
 
-- Part C: Bus minutes MAE 3.96
-- Part D: Concepts of train/test split
+ Part C: Bus minutes MAE 3.96
+ Part D: Concepts of train/test split
 
  Stack
 Python, pandas, scikit-learn, LogisticRegression, LinearRegression
